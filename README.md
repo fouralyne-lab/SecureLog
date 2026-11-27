@@ -118,11 +118,7 @@ This project allowed me to gain practical experience with:
 
 **Lyne Foura**
 
-Computer Science Student (L3 ACAD)
-
-Faculty of Computer Science
-
-Université des Sciences et de la Technologie Houari Boumediene (USTHB)
+Computer Science Student 
 
 Interested in:
 
